@@ -199,7 +199,7 @@ function AdminDashboard() {
         >
           <div>
             <h1 className="text-4xl font-bold bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-500 bg-clip-text text-transparent mb-2">
-              Admin Dashboard
+              Admin dashboard
             </h1>
             <p className="text-gray-600">Complete overview of your workspace performance</p>
           </div>
